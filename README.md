@@ -1,4 +1,14 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# RL Journey
+
+Presentation site for a one-week reinforcement learning journey (CartPole → custom envs → cluster schedulers), built with [Next.js](https://nextjs.org) on the App Router.
+
+## Deploy on Vercel
+
+Import this repo in [Vercel](https://vercel.com/new): use the default **Next.js** preset, root directory **.** , build command **`npm run build`**, output handled automatically. Requires **Node.js 20+** (see `package.json` → `engines`).
+
+---
+
+This project was bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
 
